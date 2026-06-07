@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "name": "yukino-yukinoshita",
+  "character": "雪之下雪乃",
+  "work": "やはり俺の青春ラブコメはまちがっている。",
+  "aliases": ["ゆきのした ゆきの", "Yukino Yukinoshita", "雪乃", "冰之女王", "猫百科", "二小姐"],
+  "generated_at": "2026-06-05",
+  "research_started_at": "2026-06-05",
+  "research_completed_at": "2026-06-05",
+  "latest_source_checked_at": "2026-06-05",
+  "covered_until": {
+    "date": "2026-06-05",
+    "description": "截至该日期可检索到的公开资料和用户提供材料"
+  },
+  "covered_media": [
+    "轻小说 全14卷 + 新篇 + 特典短篇（小学馆ガガガ文库）",
+    "TV动画 第1季（Brain's Base, 2013）",
+    "TV动画 第2季（feel., 2015）",
+    "TV动画 第3季（feel., 2020）",
+    "春物新篇（轻小说续篇）",
+    "萌娘百科条目"
+  ],
+  "not_covered": [
+    "2026-06-05 后发布的新剧情、新活动、新访谈、新设定修订"
+  ],
+  "source_count": 7,
+  "source_tiers": {
+    "highest": 1,
+    "high": 4,
+    "medium": 1,
+    "failed": 3
+  },
+  "quality_score": "10/11",
+  "honesty_boundary": "资料检索完成于2026-06-05。覆盖轻小说14卷新篇特典、动画3季、萌娘百科。未覆盖作者访谈原文、BD特典全部短篇、漫画改编版、PSP游戏。母亲出场有限推断置信度中等。续篇日常细节基于前期模式延伸。",
+  "csp_version": "unknown"
+}

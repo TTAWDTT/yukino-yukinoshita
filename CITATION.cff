@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Yukino Yukinoshita Skill"
+message: "If you use this skill package in a research or agent workflow, please cite this repository."
+type: software
+authors:
+  - name: "yukino-yukinoshita contributors"
+version: "1.0.0"
+date-released: "2026-06-08"
+license: MIT
+repository-code: "https://github.com/TTAWDTT/yukino-yukinoshita"
+keywords:
+  - ai-agents
+  - agent-skills
+  - roleplay
+  - character-simulation
+  - yukino-yukinoshita
